@@ -1,0 +1,9 @@
+# Project Goal
+
+The final goal is to provide an eclipse based UI for editing [turtle](http://en.wikipedia.org/wiki/Turtle_%28syntax%29) files, featuring code completion, navigation, hover info, code folding etc.
+
+The initial phase will evaluate the feasibility of using the Xtext framework for creating the editor. We will implement a prototype having the core features.
+
+# Preliminaries
+
+As some committers have no prior experience with RDF, terminology used in the documentation may not be precise to begin with and will have to stabilize over time. The brainstorming section in particular is not to be read as stating facts, but conjectures that serve as basis for discussion.
