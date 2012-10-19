@@ -1,3 +1,5 @@
+This page contains initial ideas on the Xturtle project
+
 # Project Goal
 
 The final goal is to provide an eclipse based UI for editing [turtle](http://en.wikipedia.org/wiki/Turtle_%28syntax%29) files, featuring code completion, navigation, hover info, code folding etc.
