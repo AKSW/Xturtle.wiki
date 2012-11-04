@@ -1,2 +1,2 @@
-* [Introduction](Project-Brainstorming)
-* [technical Basics](Language-and-linking-basics)
+* [Introduction](wiki/Project-Brainstorming)
+* [technical Basics](wiki/Language-and-linking-basics)
