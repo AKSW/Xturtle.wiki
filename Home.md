@@ -1,2 +1,2 @@
 * [Introduction](Project-Brainstorming)
-* [Basics](Language-and-linking-basics)
+* [technical Basics](Language-and-linking-basics)
