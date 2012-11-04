@@ -1,0 +1,37 @@
+The following is a list of the main features of the Xturtle editor.
+# Code Completion
+Code completion is invoked via ctrl-space at any position in the editor, in some cases there will be no suggestions though.
+* There are built-in templates for base and prefix definitions. Start a new statement with "pr" or "ba" and invoke code completion. 
+
+* Within prefix definitions prefix names are suggested based on a recent dump of popular prefixes (prefix.cc), for known prefixes the corresponding name space is suggested as well.
+
+* Wherever a Qname is possible, defined prefix names are suggested. Simple names are than proposed based on the subjects defined the for prefix's name space. These names are proposed based on sub-string matching, so if you start prefix:Per then prefix:AcademicPerson will be among the proposals. If the subject definition contains other label definitions, these will be taken into account as well. Currently there is a predefined list of predicate URIs which are interpreted for extraction the alternative labels.
+
+* If you invoke code completion within a URI-reference (<...), all known subjects whose URI starts with that prefix will be proposed.
+
+* String literal content will be proposed based on other string literals defined for the same predicate within the current file.
+
+##Templates
+In addition to the built-in templates, you can define your own templates via the editors preference page.
+# Navigation
+#Find declaration
+F3 jumps to one ("arbitrary") local definition of a predicate/object (simple name in a Qname or URI).
+#Hyperlinks
+ctrl-click on a predicate/object shows a list of all known local definitions. A web browser may be opened with the resource's URI.
+##Open Model Element Dialog
+shift-ctrl-F3 / shift-cmd-F3 opens a dialog that allows for locating any defined Subject which you can filter by name. The dialog will show the simple name and the file, where the subject is defined.
+The search uses the Xtext index of all known model files (not only .ttl). In case other Xtext-languages are installed, you may want to narrow the search by filtering the EClass name using "Resource".
+# Information
+## Outline and Quick Outline
+The outline view shows a list of all prefix and base definitions as well as all subjects (simple name+full URI). The Quick Outline (ctrl-o or cmd-o) is an easy way to search for a subject name within the current file using the wildcard filter.
+## Hover
+If you move the mouse over an predicate or object, the resolved URI is shown in a hover. In case the definition contains a description as string literal (with no language or @en), this description is also displayed. Currently there is a predefined list of predicate URIs which are interpreted for extraction the description.
+##Highlighting
+Text highlighting can be configured via the editor's preference page (right-click in the editor window opens the context menu, where you can access the page). In particular you can choose a style for string and number literals, comments, URIs, URIs that cannot be resolved locally, QName prefixes and their simple names (based on the casing of the first letter).
+##Folding
+You can collaps multiline definitions (e.g. String literals or entire triple-definitions). Use the context menu of the left editor margin.  
+# Restrictions
+Some restrictions are due to design choices made. If interested read about [technical details](wiki/Language-and-linking-basics).
+* Not the entire character set is supported. In most cases, you should not notice that.
+* The escaped '>' is not supported in URIs.
+* Only subject resources are linked-to, i.e. they are considered definitions. Qnames and URIs in predicates and objects are interpreted as links to a subject.
