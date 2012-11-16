@@ -9,3 +9,6 @@ The initial phase will evaluate the feasibility of using the Xtext framework for
 # Preliminaries
 
 As some committers have no prior experience with RDF, terminology used in the documentation may not be precise to begin with and will have to stabilize over time. The brainstorming section in particular is not to be read as stating facts, but conjectures that serve as basis for discussion.
+
+# Scope
+The editor is intended for prototyping and editing small files, not for browsing RDF dumps. We will not load resources dynamically from the web. All the vocabulary you need will have to be present as turtle files in your workspace.
