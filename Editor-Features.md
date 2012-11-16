@@ -31,7 +31,7 @@ Text highlighting can be configured via the editor's preference page (right-clic
 ##Folding
 You can collaps multiline definitions (e.g. String literals or entire triple-definitions). Besides "Collapse all", there is a "Collapse string" entry in the folding section of the context menu (left editor margin). This action will collapse all multi-line string literals, but will leave other folding regions unaffected.
 # Restrictions
-Some restrictions are due to design choices made. If interested read about [technical details](wiki/Language-and-linking-basics).
+Some restrictions are due to design choices made. If interested read about [technical details](Language-and-linking-basics).
 * Not the entire character set is supported. In most cases, you should not notice that.
 * The escaped '>' is not supported in URIs.
 * Only subject resources are linked-to, i.e. they are considered definitions. Qnames and URIs in predicates and objects are interpreted as links to a subject.
