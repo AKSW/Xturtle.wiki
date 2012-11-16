@@ -29,7 +29,7 @@ If you move the mouse over an predicate or object, the resolved URI is shown in 
 ##Highlighting
 Text highlighting can be configured via the editor's preference page (right-click in the editor window opens the context menu, where you can access the page). In particular you can choose a style for string and number literals, comments, URIs, URIs that cannot be resolved locally, QName prefixes and their simple names (based on the casing of the first letter).
 ##Folding
-You can collaps multiline definitions (e.g. String literals or entire triple-definitions). Use the context menu of the left editor margin.  
+You can collaps multiline definitions (e.g. String literals or entire triple-definitions). Besides "Collapse all", there is a "Collapse string" entry in the folding section of the context menu (left editor margin). This action will collapse all multi-line string literals, but will leave other folding regions unaffected.
 # Restrictions
 Some restrictions are due to design choices made. If interested read about [technical details](wiki/Language-and-linking-basics).
 * Not the entire character set is supported. In most cases, you should not notice that.
