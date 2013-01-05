@@ -1,4 +1,4 @@
-At the moment, we don't provide an update site. You'll need an eclipse with installed Xtext framework (2.3.1 or later). The editor plugins are available in the [download branch](https://github.com/AKSW/Xturtle/tree/releases).
+At the moment, we don't provide an update site. You'll need an eclipse with installed Xtext framework (2.3.1 or later). Release versions of the editor plugins will be available in the [download branch](https://github.com/AKSW/Xturtle/tree/releases), the latest build will be available [here](http://xturtle.nittka.de).
 
 Putting the extracted jars into eclipse's dropins folder should do the trick.
 
