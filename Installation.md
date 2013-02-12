@@ -3,6 +3,7 @@ Starting from an existing eclipse installation, you can install Xturtle by using
 ```
 http://xturtle.aksw.org/
 ```
+During the installation, you have to trust a certificate named `cn=Sebastian Tramp` with the Thumbprint `D4 30 D2 EF 31 78 40 DF F8 DA 6A F7 F7 EC 89 BB CF 92 44 82`. This may change in the future.
 
 Since Xtext is a dependency of the Xturtle editor, you need to install it as well. For those not having an eclipse, the easiest option is to use the latest [itemis distro](http://xtext.itemis.com/xtext/language=en/36553/downloads) where Xtext is already installed. If you have an eclipse installation, you can use the composite Xtext update site
 ```
