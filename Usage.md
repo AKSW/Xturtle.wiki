@@ -12,9 +12,9 @@ A common setup will be that you have a project V1 with basic vocabulary (rdf, rd
 
 possibly with additional project entries. You can either edit the .project file directly or open the project's properties available in the context menu. There you choose the entry "Project References" where you can select the projects to be referenced.
 
-In order to support an easy usage of Xturtle, we provide projects for common vocabularies in our [vocabulary branch](https://github.com/AKSW/Xturtle/tree/vocabularies) (as [zip file](https://github.com/AKSW/Xturtle/archive/vocabularies.zip)) which you can import and reference to.
+In order to support an easy usage of Xturtle, we provide projects for common vocabularies in our [vocabulary folder](https://github.com/AKSW/Xturtle/tree/develop/vocabularies) which you can import and reference to.
 
-You just need to download the project directories and import it as a project via menu entry
+You just need to [download](https://github.com/AKSW/Xturtle/archive/develop.zip) the project directories and import it as a project via menu entry
 
     File -> Import
 
@@ -24,4 +24,13 @@ and select then the option
 
 in the options tree.
 
-For a list of available projects, please have a look at the [repository](https://github.com/AKSW/Xturtle/tree/vocabularies).
+For a list of available projects, please have a look at the [repository](https://github.com/AKSW/Xturtle/tree/develop/vocabularies).
+
+## Turtle Templates
+
+In order to create some common structures on the fly, we ship Xturtle with an extendable list of turtle templates. These templates can be used in an eclipse typical way with autocompletion (control+space).
+
+A list of templates can be viewed and changed with a right-click in the editor window, then `Preferences...`, `Xturtle -> Templates`.
+
+If you need more here just modify the list to your needs. If you think that your templates are useful by others too, please send a pull request with changes on [the templates file](https://github.com/AKSW/Xturtle/blob/develop/de.itemis.tooling.xturtle.ui/templates/templates.xml).
+
