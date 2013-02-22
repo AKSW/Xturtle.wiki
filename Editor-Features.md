@@ -16,7 +16,7 @@ Code completion is invoked via ctrl-space at any position in the editor, in some
 In addition to the built-in templates, you can define your own templates via the editor's preference page.
 
 #Validation
-There is some basic validation, e.g. whether prefixes are unused or whether prefix and namespace match according the the prefix.cc dump. Of course, we check whether predicate and object resources are defined (in a file visible from where they are used). For most of the validations you can define the error level via the editor's preference page.
+There is some basic validation, e.g. whether prefixes are unused or whether prefix and namespace match according the prefix.cc dump. Of course, we check whether predicate and object resources are defined (in a file visible from where they are used). For most of the validations you can define the error level via the editor's preference page.
 
 #Navigation
 Note that navigation is only possible within the workspace context. Only subjects defined in .ttl files located in a project with Xtext nature are indexed. Project references are used to control the visibility among projects (they can be configured via the project's properties).
