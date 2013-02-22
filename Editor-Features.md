@@ -42,7 +42,7 @@ If you move the mouse over a resource, the resolved URI is shown in a hover. In 
 Highlighting can be configured via the editor's preference page. In particular you can choose a style for string and number literals, comments, URIs, URIs that cannot be resolved locally, Qname prefixes and their simple names (based on the casing of the first letter).
 
 ##Folding
-You can collaps multi-line definitions (e.g. String literals or entire triple-definitions) and directive blocks. Besides "Collapse all", there is a "Collapse string" entry in the folding section of the ruler context menu (left editor margin). This action will collapse all multi-line string literals, but will leave other folding regions unaffected.
+You can collapse multi-line definitions (e.g. String literals or entire triple-definitions) and directive blocks. Besides "Collapse all", there is a "Collapse string" entry in the folding section of the ruler context menu (left editor margin). This action will collapse all multi-line string literals, but will leave other folding regions unaffected.
 In the editor's preference page you can configure which type of region should be collapsed automatically when opening a file.
 
 #Customisation
