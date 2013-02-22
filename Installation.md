@@ -1,5 +1,5 @@
 # Installing Xturtle
-Starting from an existing eclipse installation, you can install Xturtle by using the updatesite
+Starting from an existing eclipse installation, you can install Xturtle by using the update site
 ```
 http://xturtle.aksw.org/
 ```
