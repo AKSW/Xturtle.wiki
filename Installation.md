@@ -9,6 +9,6 @@ Since Xtext is a dependency of the Xturtle editor, you need to install it as wel
 ```
 http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/
 ```
-for installing the necessary Xtext components.
+for installing the necessary Xtext components. Minimal requirement are Xtext runtime and Xtext UI from Xtext 2.3.1.
 
 You'll know that the editor is working, if you open a .ttl file and you are asked if you want to add the Xtext-Nature to the project. Further, on invoking code completion (ctrl-space) in the first line, something should happen...
