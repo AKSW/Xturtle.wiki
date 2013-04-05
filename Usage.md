@@ -13,6 +13,8 @@ A common setup will be that you have a project V1 with basic vocabulary (rdf, rd
 
 possibly with additional project entries. You can either edit the .project file directly or open the project's properties available in the context menu. There you choose the entry "Project References" where you can select the projects to be referenced.
 
+**Note that the latest version provides quick fixes for namespace imports. That is, if a namespace is defined somewhere in the workspace, but the corresponding project reference is missing, the quickfix will add it for you.**
+
 In order to support an easy usage of Xturtle, we provide projects for common vocabularies in our [vocabulary folder](https://github.com/AKSW/Xturtle/tree/develop/vocabularies) which you can import and reference to.
 
 You just need to [download](https://github.com/AKSW/Xturtle/archive/develop.zip) the project directories and import it as a project via menu entry
