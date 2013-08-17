@@ -14,4 +14,4 @@ for installing the necessary Xtext components. Minimal requirement are Xtext run
 You'll know that the editor is working, if you open a .ttl file and you are asked if you want to add the Xtext-Nature to the project. Further, on invoking code completion (ctrl-space) in the first line, something should happen...
 
 ## Additional requirements for installation
-For XTurtle to recognize vocabularies, and errors, you need to download and install vocabularies such as OWL, FOAF, DC, please read the usage notes as well: ttps://github.com/AKSW/Xturtle/wiki/Usage
+For XTurtle to recognize vocabularies, and errors, you need to download and install vocabularies such as OWL, FOAF, DC, please read the usage notes as well: https://github.com/AKSW/Xturtle/wiki/Usage
