@@ -1,4 +1,4 @@
-The following is a list of the main features of the Xturtle editor.
+The following is a list of the main features of the Xturtle editor. Note that **we will not load resources dynamically from the web. All the vocabulary you need will have to be present as turtle files in your workspace.**
 
 # Code Completion
 Code completion is invoked via ctrl-space at any position in the editor, in some cases there will be no suggestions though.
