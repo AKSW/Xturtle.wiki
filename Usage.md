@@ -5,29 +5,19 @@ Files within the same project will automatically know each other, i.e. subjects 
 ## Cross project linking
 (a discussion on this behavior is available at https://github.com/AKSW/Xturtle/issues/40)
 
-A common setup will be that you have a project V1 with basic vocabulary (rdf, rdfs,...) and others you are actively working on, e.g. P1 and P2. Each project contains a .project file. If you want P1 to know the subjects defined in V1, you have to add a project reference, i.e. P1's .project file must contain
+A common setup will be that you have a project with basic vocabulary (rdf, rdfs,...) - let's assume the project name is `xturtle.core` - and others you are actively working on, e.g. `my.sample.project`. Each project contains a .project file. If you want `my.sample.project` to know the subjects defined in `xturtle.core`, you have to add a project reference, i.e. `my.sample.project`'s `.project` file must contain
 
     <projects>
-        <project>V1</project>
+        <project>xturtle.core</project>
     </projects>
 
-possibly with additional project entries. You can either edit the .project file directly or open the project's properties available in the context menu. There you choose the entry "Project References" where you can select the projects to be referenced.
+possibly with additional project entries. There are several ways to achieve that
 
-**Note that the latest version provides quick fixes for namespace imports. That is, if a namespace is defined somewhere in the workspace, but the corresponding project reference is missing, the quickfix will add it for you.**
+1. You can edit the `.project` file directly.
+2. Open the project's properties available in the context menu. There you choose the entry "Project References" where you can select the projects to be referenced.
+3. **Since version 1.0.1 there are quick fixes for namespace imports.** If your project actually uses a namespace defined somewhere in the workspace and the corresponding project reference is missing, applying the quickfix will add it for you. (A problem marker with a light bulb indicates that there is a quickfix.)
 
-In order to support an easy usage of Xturtle, we provide projects for common vocabularies in our [vocabulary folder](https://github.com/AKSW/Xturtle/tree/develop/vocabularies) which you can import and reference to.
-
-You just need to [download](https://github.com/AKSW/Xturtle/archive/develop.zip) the project directories and import it as a project via menu entry
-
-    File -> Import
-
-and select then the option
-
-    General -> Existing Projects into Workspace
-
-in the options tree.
-
-For a list of available projects, please have a look at the [repository](https://github.com/AKSW/Xturtle/tree/develop/vocabularies).
+In order to support an easy usage of Xturtle, we provide projects for common vocabularies in our [vocabulary folder](https://github.com/AKSW/Xturtle/tree/develop/vocabularies). See the [installation page](Installation) for details.
 
 ## Turtle Templates
 
