@@ -13,5 +13,18 @@ for installing the necessary Xtext components. Minimal requirement are Xtext run
 
 You'll know that the editor is working, if you open a .ttl file and you are asked if you want to add the Xtext-Nature to the project. Further, on invoking code completion (ctrl-space) in the first line, something should happen...
 
-## Additional requirements for installation
-For XTurtle to recognize vocabularies, and errors, you need to download and install vocabularies such as OWL, FOAF, DC, please read the usage notes as well: https://github.com/AKSW/Xturtle/wiki/Usage
+## My first Xturtle project.
+### Creating the project
+In the file menu choose `New->Other->Xtext->Xturtle Project` and hit `Next`. Enter the project name `my.first.xturtle.project` and hit `Finish`. The project is created and an initial file is opened. Type the following text at the end of the file: `<> a o`
+Now invoke code completion (ctrl-space). The only entry "owl" is already selected (it is proposed as there is a prefix directive for owl). Hit enter.
+Invoke code completion again and note that no subject of the owl namespace is proposed.
+### Importing default vocabulary into the workspace
+In the Xturtle repository we provide some commonly used vocabulary.
+1. Download [develop.zip](https://github.com/AKSW/Xturtle/archive/develop.zip) and save it somewhere on your disk.
+2. In the file menu choose `Import->General->Existing Projects into Workspace` and hit `Next`. Choose `Select archive file`, browse to the file's location, select and open it. In the Import dialog, you now see all available projects. Deselect all the ones starting with "de.itemis" and hit `Finish`.
+3. Your workspace should now contain the vocabulary projects.
+### Making the vocabluary available
+Open the context menu of `example.ttl` (either in the editor or in the package explorer) and choose `Validate`. This is necessary as importing new projects does not cause revalidation of a file.
+There should be a quickfix marker for the first line of the file (light bulb with blue i left of `@prefix`). Click on that. A single quick fix `add project reference to xturtle.core` should appear. Select it and hit enter.
+
+If you now continue typing the last line `<> a owl:Ont` and invoke code completion, the list should not be empty anymore.
