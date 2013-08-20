@@ -20,6 +20,7 @@ Now invoke code completion (ctrl-space). The only entry "owl" is already selecte
 Invoke code completion again and note that no subject of the owl namespace is proposed.
 ### Importing default vocabulary into the workspace
 In the Xturtle repository we provide some commonly used vocabulary.
+
 1. Download [develop.zip](https://github.com/AKSW/Xturtle/archive/develop.zip) and save it somewhere on your disk.
 2. In the file menu choose `Import->General->Existing Projects into Workspace` and hit `Next`. Choose `Select archive file`, browse to the file's location, select and open it. In the Import dialog, you now see all available projects. Deselect all the ones starting with "de.itemis" and hit `Finish`.
 3. Your workspace should now contain the vocabulary projects.
