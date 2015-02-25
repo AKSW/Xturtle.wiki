@@ -8,12 +8,12 @@ Option 2: If you are already using Eclipse, you are required to install Xtext. T
 ```
 http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/
 ```
-For installing the necessary Xtext components. Minimal requirement are Xtext runtime and Xtext UI from Xtext 2.3.1. (A quick test indicates that the editor can be used under Eclipse Kepler with Xtext 2.4.2. as well. If you experience problems with certain features, please report a bug.)
+For installing the necessary Xtext components. Minimal requirement are Xtext runtime and Xtext UI from Xtext 2.3.1. For later versions, "Xtext Redistributable"s are available. If you experience problems with certain Xtext versions or Xturtle features, please report a bug.
 
 ## Eclipse plugins
 Eclipse plugins can be installed via `Help->Install New Software` and then adding the update site of the plugin.
 
-## Installation of XTurtle
+## Installation of Xturtle
 Starting from an existing eclipse installation, you can install Xturtle by using the update site
 ```
 http://xturtle.aksw.org/
