@@ -27,6 +27,10 @@ Note that navigation is only possible within the workspace context. Only subject
 ##Find declaration
 F3 jumps to one ("arbitrary") definition of a predicate/object (simple name in a Qname or URI).
 
+##Find references
+Shift-ctrl-g / shift-cmd-g searches for all references to the given resource. For predicates and objects the action behaves as if invoked on the linked subject.
+Note that there is currently a bug for this feature in case the same subject is defined multiple times in the same file.
+
 ##Hyperlinks
 Ctrl-click on a URI/Qname shows a list of all known definitions. A web browser may be opened with the resource's URI as well.
 
@@ -57,9 +61,3 @@ The preference page for the Xturtle editor can be used for customising
 * Hover information
 
 One way of opening it is from the context menu in the editor window (right-click) which contains an entry for the preference page. Some of the changes will take effect only after a rebuild of the file/workspace as the Xtext index has to be populated with new information. As a complete rebuild may take some time, we do not invoke it automatically. Use the "Run"-menu entry "clean" in order to do so manually.
-
-# Restrictions
-Some restrictions are due to design choices made. If interested read about [technical details](Language-and-linking-basics).
-* Not the entire character set is supported. In most cases, you should not notice that.
-* The escaped '>' is not supported in URIs.
-* Only subject resources are linked-to, i.e. they are considered definitions. Qnames and URIs in predicates and objects are interpreted as links to a subject.
