@@ -11,12 +11,11 @@ Support for parts of the new syntax has been implemented. [Oomph](https://wiki.e
 * SPARQL prefix and base syntax is and will not be supported.
 * Incorrect escape sequences and IRI syntax errors are not properly detected.
 * Not the entire character range is supported in all cases. In most cases, you should not notice that.
-* Colons in local names are not supported, but I am experimenting with that language feature.
 
 Try out the snapshot version by installing Xturtle from the snapshot update site
 
 ```
-http://xturtle.nittka.de/snapshot/
+http://xturtle.nittka.de/snapshot/site.xml
 ```
 
 We have tried to minimize the syntactic limitations. If you have examples that you think should be supported as well, please file an issue or send an email to alex(at)nittka.de.

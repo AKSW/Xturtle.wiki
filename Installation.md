@@ -26,7 +26,7 @@ During the installation, you have to trust a certificate named `cn=Sebastian Tra
 
 The latest snaphot version including the latest bug fixes and enhancements can be installed via the snapshot update site
 ```
-http://xturtle.nittka.de/snapshot/
+http://xturtle.nittka.de/snapshot/site.xml
 ```
 
 You'll know that the editor is working, if you open a .ttl file and you are asked if you want to add the Xtext-Nature to the project. Further, on invoking code completion (ctrl-space) in the first line, something should happen...
