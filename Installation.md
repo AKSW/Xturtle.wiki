@@ -20,6 +20,10 @@ Starting from an existing eclipse installation, you can install Xturtle by using
 ```
 http://xturtle.aksw.org/site.xml
 ```
+or
+```
+https://raw.githubusercontent.com/AKSW/Xturtle/gh-pages/site.xml
+```
 
 During the installation, you have to trust a certificate named `cn=Sebastian Tramp` with the Thumbprint `D4 30 D2 EF 31 78 40 DF F8 DA 6A F7 F7 EC 89 BB CF 92 44 82`. This may change in the future.
 
