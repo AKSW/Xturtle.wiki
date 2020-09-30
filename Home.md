@@ -8,6 +8,7 @@ Support for parts of the new syntax has been implemented. [Oomph](https://wiki.e
 * [technical Basics (language/linking)](wiki/Language-and-linking-basics) explaining some restrictions wrt linking.
 
 ## Known Limitations
+* All vocabulary must exist in ttl format and be linked [locally](wiki/Project-Brainstorming#scope). See [Usage](Usage#cross-project-linking) for an explanation how to do the linking.
 * SPARQL prefix and base syntax is and will not be supported.
 * Incorrect escape sequences and IRI syntax errors ([currently addressed issue](https://github.com/AKSW/Xturtle/issues/67)) are not properly detected.
 * Not the entire character range is supported in all cases. In most cases, you should not notice that.
