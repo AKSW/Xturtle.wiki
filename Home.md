@@ -1,5 +1,10 @@
 After a lengthy quiet period, some work has been done on Xturtle.
-Support for parts of the new syntax has been implemented. [Oomph](https://wiki.eclipse.org/Eclipse_Oomph_Installer) setups for developing and using Xturtle have been created. The project's web page contents have been moved to the Git repository.
+The plugin verion 2.X should be compatible with recent Eclipse versions.
+Support for parts of the new syntax has been implemented.
+[Oomph](https://wiki.eclipse.org/Eclipse_Oomph_Installer) setups for developing and using Xturtle have been created.
+For Development use Eclipse IDE for Java and DSL Developers 2022-06 and the [development setup file](https://raw.githubusercontent.com/AKSW/Xturtle/master/xturtleDev.setup).
+The setup file does not include the Xtext dependencies, anymore.
+The project's web page contents have been moved to the Git repository.
 
 ## Contents
 * [Introduction](wiki/Project-Brainstorming)

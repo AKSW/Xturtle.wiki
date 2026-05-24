@@ -13,17 +13,19 @@ Option 2: If you are already using Eclipse, you are required to install Xtext. T
 ```
 http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/
 ```
-For installing the necessary Xtext components. Minimal requirement is the Xtext Redistributable 2.6.0. If you experience problems with certain Xtext versions or Xturtle features, please report a bug.
+For installing the necessary Xtext components. Minimal requirement is the Xtext Redistributable 2.6.0 (Xturtle 1.X) or 2.23.0 (Xturtle 2.X). If you experience problems with certain Xtext versions or Xturtle features, please report a bug.
 
 ## Installation of Xturtle
 Starting from an existing eclipse installation, you can install Xturtle by using the update site
 ```
-http://xturtle.aksw.org/site.xml
+https://raw.githubusercontent.com/AKSW/Xturtle/gh-pages/site.xml
 ```
 or
 ```
-https://raw.githubusercontent.com/AKSW/Xturtle/gh-pages/site.xml
+http://xturtle.aksw.org/site.xml
 ```
+
+(The latter official update site is currently not working.)
 
 During the installation, you have to trust a certificate named `cn=Sebastian Tramp` with the Thumbprint `D4 30 D2 EF 31 78 40 DF F8 DA 6A F7 F7 EC 89 BB CF 92 44 82`. This may change in the future.
 
